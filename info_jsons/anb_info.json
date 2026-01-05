@@ -1,0 +1,63 @@
+{
+    "title": "anb - arab national bank",
+    "description": "We are excited to introduce our latest version with a set of new features that enhance your banking experience.\r\n- Murabaha deposit account, a Sharia-compliant investment product with competitive returns.\r\n- Simple and convenient monthly savings with Waed Saving Account.\r\n- Download certify account statement without the need to visit the branch.\r\n- General Enhancements.\r\nThanks for using anb.\r\n\r\nيسعدنا تقديم احدث اصدار لدينا مع مجموعة من المميزات الجديدة التي تعزز تجربتك المصرفية. \r\n- حساب وديعة مرابحة، منتج استثماري متوافق مع أحكام الشريعة الإسلامية ويوفر عوائد تنافسية.\r\n- توفير شهري بسيط ومريح مع حساب التوفير واعد.\r\n- تحميل كشف حساب معتمد بدون الحاجة الى زيارة الفرع. \r\n- تحسينات عامة. \r\nشكرا لاستخدامك .anb",
+    "descriptionHTML": "We are excited to introduce our latest version with a set of new features that enhance your banking experience.<br>- Murabaha deposit account, a Sharia-compliant investment product with competitive returns.<br>- Simple and convenient monthly savings with Waed Saving Account.<br>- Download certify account statement without the need to visit the branch.<br>- General Enhancements.<br>Thanks for using anb.<br><br>يسعدنا تقديم احدث اصدار لدينا مع مجموعة من المميزات الجديدة التي تعزز تجربتك المصرفية. <br>- حساب وديعة مرابحة، منتج استثماري متوافق مع أحكام الشريعة الإسلامية ويوفر عوائد تنافسية.<br>- توفير شهري بسيط ومريح مع حساب التوفير واعد.<br>- تحميل كشف حساب معتمد بدون الحاجة الى زيارة الفرع. <br>- تحسينات عامة. <br>شكرا لاستخدامك .anb",
+    "summary": "يجعل إدارة أموالك أسهل واسرع في أي وقت وأي مكان anb تصميم عصري وفريد من",
+    "installs": "100,000+",
+    "minInstalls": 100000,
+    "realInstalls": 413331,
+    "score": 4.3911915,
+    "ratings": 8307,
+    "reviews": 3005,
+    "histogram": [
+        817,
+        150,
+        278,
+        774,
+        6283
+    ],
+    "price": 0,
+    "free": true,
+    "currency": "SAR",
+    "sale": false,
+    "saleTime": null,
+    "originalPrice": null,
+    "saleText": null,
+    "offersIAP": false,
+    "inAppProductPrice": null,
+    "developer": "Arab National Bank",
+    "developerId": "Arab+National+Bank",
+    "developerEmail": "anbsupport@anb.com.sa",
+    "developerWebsite": "https://anb.com.sa/web/anb/contact-us",
+    "developerAddress": null,
+    "privacyPolicy": "https://anb.com.sa/web/anb/privacy-notice?p_l_back_url=%2Far%2Fweb%2Fanb%2Fsearch-results%3Fq%3D%25D8%25A7%25D9%2584%25D8%25AE%25D8%25B5%25D9%2588%25D8%25B5%25D9%258A%25D8%25A9",
+    "genre": "Finance",
+    "genreId": "FINANCE",
+    "categories": [
+        {
+            "name": "Finance",
+            "id": "FINANCE"
+        }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/MLp2ePsSU7Hn3jcbiwTx-hJ1VP4KeKg57rwwQ8oa0MNLdVxG7vU4O0pi_HP2BAe4kXBz",
+    "headerImage": "https://play-lh.googleusercontent.com/owMxzuHs3E2LyS97ra8aN8Xk6hf1m8GyAPKMceAIe7tTEK9UIgt5-VSUsF0znYXdttA",
+    "screenshots": [
+        "https://play-lh.googleusercontent.com/YigPqiE7yEzOAMU6xOdgzI1ylAI7_JfUGmJi3WqwHrC2CvyC3G7N99cDMFrldSxTRA",
+        "https://play-lh.googleusercontent.com/qNfCh4royv8auufQe4XI0GQ0q7v2vJrRL8SH_BlBI-yakZIydJEmY1z3MCoAkduGoQ",
+        "https://play-lh.googleusercontent.com/dUo8OWBVDI7GPM256phZyo6SWbv2mT5KoQef64bi3_jKfT8HGDaGUFStPXqnszWgag",
+        "https://play-lh.googleusercontent.com/358dDOqLR-x_5z73PWNkQDrU8VyqGYcwAa5E96ZQGZ_3E5OW5qsl1zmhcs1iv6vpQKlu"
+    ],
+    "video": null,
+    "videoImage": null,
+    "contentRating": "Rated for 3+",
+    "contentRatingDescription": null,
+    "adSupported": false,
+    "containsAds": false,
+    "released": "May 22, 2023",
+    "lastUpdatedOn": "May 8, 2024",
+    "updated": 1715158602,
+    "version": "3.53",
+    "comments": [],
+    "appId": "com.anb.mobile.prod",
+    "url": "https://play.google.com/store/apps/details?id=com.anb.mobile.prod&hl=en&gl=SA"
+}

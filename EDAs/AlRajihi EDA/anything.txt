@@ -1,0 +1,129 @@
+Training fold 1/5...
+/usr/local/lib/python3.10/dist-packages/huggingface_hub/utils/_token.py:89: UserWarning: 
+The secret `HF_TOKEN` does not exist in your Colab secrets.
+To authenticate with the Hugging Face Hub, create a token in your settings tab (https://huggingface.co/settings/tokens), set it as secret in your Google Colab and restart your session.
+You will be able to reuse this secret in all of your notebooks.
+Please note that authentication is recommended but still optional to access public models or datasets.
+  warnings.warn(
+config.json: 100%
+ 594/594 [00:00<00:00, 42.5kB/s]
+modules.json: 100%
+ 229/229 [00:00<00:00, 16.1kB/s]
+config_sentence_transformers.json: 100%
+ 122/122 [00:00<00:00, 4.11kB/s]
+README.md: 100%
+ 3.73k/3.73k [00:00<00:00, 227kB/s]
+sentence_bert_config.json: 100%
+ 53.0/53.0 [00:00<00:00, 2.96kB/s]
+model.safetensors: 100%
+ 438M/438M [00:08<00:00, 61.2MB/s]
+tokenizer_config.json: 100%
+ 1.19k/1.19k [00:00<00:00, 87.2kB/s]
+vocab.txt: 100%
+ 232k/232k [00:00<00:00, 744kB/s]
+tokenizer.json: 100%
+ 466k/466k [00:00<00:00, 7.99MB/s]
+special_tokens_map.json: 100%
+ 239/239 [00:00<00:00, 17.2kB/s]
+/usr/local/lib/python3.10/dist-packages/transformers/tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+1_Pooling/config.json: 100%
+ 190/190 [00:00<00:00, 7.46kB/s]
+model_head.pkl not found on HuggingFace Hub, initialising classification head with random weights. You should TRAIN this model on a downstream task to use it for predictions and inference.
+<ipython-input-7-1ae5f57d1786>:38: DeprecationWarning: `SetFitTrainer` has been deprecated and will be removed in v2.0.0 of SetFit. Please use `Trainer` instead.
+  trainer = SetFitTrainer(
+Map: 100%
+ 24/24 [00:00<00:00, 793.44 examples/s]
+***** Running training *****
+  Num unique pairs = 960
+  Batch size = 16
+  Num epochs = 1
+ [60/60 00:12, Epoch 1/1]
+Step	Training Loss
+1	0.268600
+50	0.021500
+***** Running evaluation *****
+Downloading builder script: 100%
+ 4.20k/4.20k [00:00<00:00, 247kB/s]
+Metrics for fold 1: {'accuracy': 0.929697941726811}
+Fold 1 completed, GPU memory cleared.
+Training fold 2/5...
+/usr/local/lib/python3.10/dist-packages/transformers/tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+model_head.pkl not found on HuggingFace Hub, initialising classification head with random weights. You should TRAIN this model on a downstream task to use it for predictions and inference.
+<ipython-input-7-1ae5f57d1786>:38: DeprecationWarning: `SetFitTrainer` has been deprecated and will be removed in v2.0.0 of SetFit. Please use `Trainer` instead.
+  trainer = SetFitTrainer(
+Map: 100%
+ 24/24 [00:00<00:00, 890.98 examples/s]
+***** Running training *****
+  Num unique pairs = 960
+  Batch size = 16
+  Num epochs = 1
+ [60/60 00:15, Epoch 1/1]
+Step	Training Loss
+1	0.241600
+50	0.068000
+***** Running evaluation *****
+Metrics for fold 2: {'accuracy': 0.938162701594939}
+Fold 2 completed, GPU memory cleared.
+Training fold 3/5...
+/usr/local/lib/python3.10/dist-packages/transformers/tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+model_head.pkl not found on HuggingFace Hub, initialising classification head with random weights. You should TRAIN this model on a downstream task to use it for predictions and inference.
+<ipython-input-7-1ae5f57d1786>:38: DeprecationWarning: `SetFitTrainer` has been deprecated and will be removed in v2.0.0 of SetFit. Please use `Trainer` instead.
+  trainer = SetFitTrainer(
+Map: 100%
+ 24/24 [00:00<00:00, 790.72 examples/s]
+***** Running training *****
+  Num unique pairs = 960
+  Batch size = 16
+  Num epochs = 1
+ [60/60 00:14, Epoch 1/1]
+Step	Training Loss
+1	0.222900
+50	0.079700
+***** Running evaluation *****
+Metrics for fold 3: {'accuracy': 0.9433752116189967}
+Fold 3 completed, GPU memory cleared.
+Training fold 4/5...
+/usr/local/lib/python3.10/dist-packages/transformers/tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+model_head.pkl not found on HuggingFace Hub, initialising classification head with random weights. You should TRAIN this model on a downstream task to use it for predictions and inference.
+<ipython-input-7-1ae5f57d1786>:38: DeprecationWarning: `SetFitTrainer` has been deprecated and will be removed in v2.0.0 of SetFit. Please use `Trainer` instead.
+  trainer = SetFitTrainer(
+Map: 100%
+ 24/24 [00:00<00:00, 920.18 examples/s]
+***** Running training *****
+  Num unique pairs = 960
+  Batch size = 16
+  Num epochs = 1
+ [60/60 00:33, Epoch 1/1]
+Step	Training Loss
+1	0.126500
+50	0.014200
+***** Running evaluation *****
+Metrics for fold 4: {'accuracy': 0.91249721541546}
+Fold 4 completed, GPU memory cleared.
+Training fold 5/5...
+/usr/local/lib/python3.10/dist-packages/transformers/tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+model_head.pkl not found on HuggingFace Hub, initialising classification head with random weights. You should TRAIN this model on a downstream task to use it for predictions and inference.
+<ipython-input-7-1ae5f57d1786>:38: DeprecationWarning: `SetFitTrainer` has been deprecated and will be removed in v2.0.0 of SetFit. Please use `Trainer` instead.
+  trainer = SetFitTrainer(
+Map: 100%
+ 24/24 [00:00<00:00, 769.44 examples/s]
+***** Running training *****
+  Num unique pairs = 960
+  Batch size = 16
+  Num epochs = 1
+ [60/60 00:26, Epoch 1/1]
+Step	Training Loss
+1	0.180000
+50	0.027200
+***** Running evaluation *****
+Metrics for fold 5: {'accuracy': 0.971040320784139}
+Fold 5 completed, GPU memory cleared.
+Average cross-validation metrics: {'accuracy': 0.9389546782280691}
+
+========================================================================
+
